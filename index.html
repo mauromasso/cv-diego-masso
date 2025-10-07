@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CV – Diego Mauricio Masso</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="container">
+    <div class="header-top">
+      <h1 id="name">Diego Mauricio Masso</h1>
+      <div class="lang-switch">
+        <button id="btn-es" class="active">ES</button>
+        <button id="btn-en">EN</button>
+      </div>
+    </div>
+    <p id="tagline">Curriculum vitae</p>
+    <div class="contact">
+      <a id="email" href="mailto:diego@example.com">diego@example.com</a>
+      <span>·</span>
+      <a id="phone" href="tel:+57XXXXXXXXXX">+57 XXX XXX XXXX</a>
+      <span>·</span>
+      <a id="location" href="#">Colombia</a>
+      <span>·</span>
+      <a id="pdf" href="assets/Curriculum Vitae Diego Mauricio Masso.pdf" download>Descargar PDF</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section>
+      <h2 data-i18n="about_title">Sobre mí</h2>
+      <p data-i18n="about_text">Profesional con experiencia en [tu campo].</p>
+    </section>
+
+    <section>
+      <h2 data-i18n="education_title">Educación</h2>
+      <ul class="timeline" id="education_list">
+        <li>
+          <div>
+            <strong data-i18n="edu_1_title">Título / Universidad</strong>
+            <span class="meta" data-i18n="edu_1_meta">Año – Ciudad</span>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2 data-i18n="experience_title">Experiencia</h2>
+      <ul class="timeline" id="experience_list">
+        <li>
+          <div>
+            <strong data-i18n="exp_1_title">Cargo – Empresa</strong>
+            <span class="meta" data-i18n="exp_1_meta">Año – Ciudad</span>
+            <p class="bullets" data-i18n="exp_1_desc">Responsabilidades y logros destacados.</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2 data-i18n="skills_title">Habilidades</h2>
+      <ul class="chips" id="skills_list">
+        <li>Gestión de proyectos</li>
+        <li>Analítica</li>
+        <li>Comunicación</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2 data-i18n="contact_title">Contacto</h2>
+      <form name="contact" method="POST" data-netlify="true">
+        <input type="hidden" name="form-name" value="contact" />
+        <div class="grid">
+          <label>
+            <span data-i18n="form_name">Nombre</span>
+            <input type="text" name="name" required />
+          </label>
+          <label>
+            <span data-i18n="form_email">Email</span>
+            <input type="email" name="email" required />
+          </label>
+        </div>
+        <label>
+          <span data-i18n="form_message">Mensaje</span>
+          <textarea name="message" rows="5" required></textarea>
+        </label>
+        <button type="submit" class="primary" data-i18n="form_send">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="container small">
+    <p id="footer_note">© <span id="year"></span> Diego Mauricio Masso</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
